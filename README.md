@@ -1,6 +1,6 @@
 # k-workflow-action
 
-K0951 · 动作清单解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0951 · 动作清单解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 动作清单（action.yml）解析校验器，校验动作名、运行时类型（composite/node20/docker）与对应入口点要求。
 
@@ -11,7 +11,7 @@ K0951 · 动作清单解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import workflow_action;`：
 
 ```sh
-k add kense-labs/k-workflow-action --version "^0.1.0"
+k add kense-labs/k-workflow-action --version "^0.1.1"
 k lock
 k audit
 ```
