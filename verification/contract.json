@@ -1,0 +1,8 @@
+{
+  "scope": "动作清单（action.yml）解析校验器，校验动作名、运行时类型（composite/node20/docker）与对应入口点要求。",
+  "domain": "动作名、4 类运行时与入口点配置共 32 组清单校验。",
+  "mutant": [
+    "    if rt_id != 1 && entrypoint.len == 0 {",
+    "    if false && rt_id != 1 && entrypoint.len == 0 {"
+  ]
+}
