@@ -1,7 +1,7 @@
 namespace workflow_action;
 
 import std;
-import .internal.core;
+import .internal.workflow_action_core;
 
 struct ActionSpec {
     ok:         bool = false,
@@ -21,7 +21,7 @@ fn load_action(name: const u8[:], runtime: const u8[:], entrypoint: const u8[:])
     if name.len == 0 {
         return ActionSpec { ok: false, rc: 1, .. };
     }
-    let rt_id = core::classify_runtime(runtime);
+    let rt_id = workflow_action_core::classify_runtime(runtime);
     if rt_id == 0 {
         return ActionSpec { ok: false, rc: 2, .. };
     }
