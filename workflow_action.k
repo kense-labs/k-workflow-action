@@ -9,7 +9,7 @@ struct ActionSpec {
     runtime_id: i64  = 0,
 }
 
-fn action_diagnostic(rc: i64) -> const u8[:] {
+inline fn action_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_action_name"; }
     if rc == 2 { return "unsupported_action_runtime"; }
@@ -17,7 +17,7 @@ fn action_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn load_action(name: const u8[:], runtime: const u8[:], entrypoint: const u8[:]) -> ActionSpec {
+inline fn load_action(name: const u8[:], runtime: const u8[:], entrypoint: const u8[:]) -> ActionSpec {
     if name.len == 0 {
         return ActionSpec { ok: false, rc: 1, .. };
     }
